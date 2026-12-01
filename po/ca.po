@@ -12,8 +12,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libhandy\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/libhandy/issues\n"
-"POT-Creation-Date: 2023-05-26 23:02+0000\n"
-"PO-Revision-Date: 2025-03-02 23:19+0200\n"
+"POT-Creation-Date: 2023-03-01 15:19+0000\n"
+"PO-Revision-Date: 2026-11-29 13:09+0100\n"
 "Last-Translator: Jordi Mas i Herǹandez, <jmas@softcatala.org>\n"
 "Language-Team: Catalan (https://www.transifex.com/softcatala/teams/62837/"
 "ca/)\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 2.4.2\n"
+"X-Generator: Poedit 3.6\n"
 
 #: glade/glade-hdy-carousel.c:160 glade/glade-hdy-header-bar.c:118
 #: glade/glade-hdy-leaflet.c:184
@@ -417,9 +417,8 @@ msgid "Reveal Progress"
 msgstr "Mostra el progrés"
 
 #: src/hdy-flap.c:1633
-#, fuzzy
 msgid "The current reveal transition progress"
-msgstr "El progrés de transició revelat actual"
+msgstr "El progrés actual de la transició de revelat"
 
 #: src/hdy-flap.c:1648
 msgid "Fold Policy"
@@ -434,10 +433,8 @@ msgid "Fold Duration"
 msgstr "Durada del plec"
 
 #: src/hdy-flap.c:1664
-#, fuzzy
-#| msgid "The mode transition animation duration, in milliseconds"
 msgid "The fold transition animation duration, in milliseconds"
-msgstr "Durada de l'animació del mode de transició, en mil·lisegons"
+msgstr "La durada de l'animació de transició de plecs, en mil·lisegons"
 
 #: src/hdy-flap.c:1680 src/hdy-leaflet.c:1059 src/hdy-stackable-box.c:3036
 msgid "Folded"
@@ -460,10 +457,8 @@ msgid "Transition Type"
 msgstr "Tipus de transició"
 
 #: src/hdy-flap.c:1717
-#, fuzzy
-#| msgid "The type of animation used to transition"
 msgid "The type of animation used for reveal and fold transitions"
-msgstr "Tipus d'animació utilitzat en la transició"
+msgstr "El tipus d'animació utilitzat per a les transicions revelat i plegat"
 
 #: src/hdy-flap.c:1735
 msgid "Modal"
@@ -777,15 +772,12 @@ msgid "Description"
 msgstr "Descripció"
 
 #: src/hdy-preferences-group.c:308
-#, fuzzy
 msgid "Use markup"
 msgstr "Utilitza marcatge"
 
 #: src/hdy-preferences-group.c:309
-#, fuzzy
-#| msgid "Whether or not the title bar is in selection mode"
 msgid "Whether to use markup for the title and description"
-msgstr "Si la barra de títol està o no en mode selecció"
+msgstr "Si s'ha d'utilitzar el marcatge per al títol i la descripció"
 
 #: src/hdy-preferences-row.c:116
 msgid "The title of the preference"
@@ -860,9 +852,8 @@ msgid "Homogeneous sizing"
 msgstr "Dimensionat homogeni"
 
 #: src/hdy-squeezer.c:1137
-#, fuzzy
 msgid "The widget currently visible in the squeezer"
-msgstr "El giny visible actualment en el spker"
+msgstr "El giny actualment visible a l'espremador"
 
 #: src/hdy-squeezer.c:1171
 msgid "The type of animation used to transition"
@@ -985,10 +976,8 @@ msgid "Whether swipe direction is reversed"
 msgstr "Si la direcció de lliscat s'ha invertit"
 
 #: src/hdy-swipe-tracker.c:1131
-#, fuzzy
-#| msgid "Whether to allow dragging with mouse pointer"
 msgid "Whether to allow swiping for more than one snap point at a time"
-msgstr "Si es permet arrossegar amb el punter del ratolí"
+msgstr "Si s'ha de permetre lliscar més d'un punt de captura alhora"
 
 #: src/hdy-tab-bar.c:516 src/hdy-tab-box.c:3509 src/hdy-tab-box.c:3510
 #: src/hdy-tab.c:906 src/hdy-tab.c:907
@@ -996,9 +985,8 @@ msgid "View"
 msgstr "Visualització"
 
 #: src/hdy-tab-bar.c:517
-#, fuzzy
 msgid "The view the tab bar controls."
-msgstr "La vista dels controls de la barra de pestanyes."
+msgstr "La vista que controla la barra de pestanyes."
 
 #: src/hdy-tab-bar.c:530
 msgid "Start action widget"
@@ -1049,9 +1037,8 @@ msgid "Whether tabs use inverted layout"
 msgstr "Si les pestanyes utilitzen una disposició invertida"
 
 #: src/hdy-tab-bar.c:637 src/hdy-tab-bar.c:638
-#, fuzzy
 msgid "Extra drag destination targets"
-msgstr "Objectius de destinació de l'arrossegament extra"
+msgstr "Objectes de destinació d'arrossegament extra"
 
 #: src/hdy-tab-bar.c:654
 msgid "Is overflowing"
@@ -1083,10 +1070,8 @@ msgid "Needs Attention Right"
 msgstr "Necessita atenció a la dreta"
 
 #: src/hdy-tab-box.c:3537 src/hdy-tab-box.c:3538
-#, fuzzy
-#| msgid "Resize"
 msgid "Resize Frozen"
-msgstr "Redimensiona"
+msgstr "Redimensionament congelat"
 
 #: src/hdy-tab.c:920 src/hdy-tab.c:921
 msgid "Dragging"
@@ -1109,10 +1094,8 @@ msgid "Child"
 msgstr "Fill"
 
 #: src/hdy-tab-view.c:379
-#, fuzzy
-#| msgid "The name of the child page"
 msgid "The child of the page"
-msgstr "Nom de la pàgina fill"
+msgstr "El fill de la pàgina"
 
 #: src/hdy-tab-view.c:394
 msgid "Parent"
@@ -1139,15 +1122,12 @@ msgid "The title of the page"
 msgstr "El títol de la pàgina"
 
 #: src/hdy-tab-view.c:460
-#, fuzzy
 msgid "Tooltip"
-msgstr "Indicador de funció"
+msgstr "Indicador"
 
 #: src/hdy-tab-view.c:461
-#, fuzzy
-#| msgid "The name of the child page"
 msgid "The tooltip of the page"
-msgstr "Nom de la pàgina fill"
+msgstr "El consell de la pàgina"
 
 #: src/hdy-tab-view.c:479
 msgid "Icon"
@@ -1174,15 +1154,12 @@ msgid "An indicator icon for the page"
 msgstr "Una icona d'indicador per a la pàgina"
 
 #: src/hdy-tab-view.c:542
-#, fuzzy
 msgid "Indicator activatable"
-msgstr "Interactiu"
+msgstr "Indicador activable"
 
 #: src/hdy-tab-view.c:543
-#, fuzzy
-#| msgid "Whether the expansion is enabled"
 msgid "Whether the indicator icon is activatable"
-msgstr "Si l'expansió està habilitada"
+msgstr "Si la icona de l'indicador és activable"
 
 #: src/hdy-tab-view.c:560 src/hdy-view-switcher-button.c:232
 msgid "Needs attention"
@@ -1307,18 +1284,16 @@ msgid "Hint the view needs attention"
 msgstr "Suggeriu que la vista necessita atenció"
 
 #: src/hdy-view-switcher.c:537
-#, fuzzy
 msgid "Narrow ellipsize"
-msgstr "Escala estreta"
+msgstr "El·lipsi estreta"
 
 #: src/hdy-view-switcher.c:538
-#, fuzzy
 msgid ""
 "The preferred place to ellipsize the string, if the narrow mode label does "
 "not have enough room to display the entire string"
 msgstr ""
-"El lloc preferit per ellipsize la cadena si l'etiqueta del mode estret no té "
-"prou espai per a mostrar tota la cadena"
+"El lloc preferit per truncar la cadena amb punts suspensius, si l'etiqueta "
+"en mode estret no disposa de prou espai per mostrar la cadena completa."
 
 #: src/hdy-view-switcher-title.c:300
 msgid "View switcher enabled"
